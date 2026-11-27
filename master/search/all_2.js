@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['c_0',['REST API for C++',['../index.html',1,'']]],
+  ['cancel_1',['cancel',['../d4/dbd/structcpp__restapi_1_1detail_1_1FetchAwaitable.html#ab04daa6d2b2d68e3c0491734314616ef',1,'cpp_restapi::detail::FetchAwaitable::cancel'],['../da/d61/structcpp__restapi_1_1detail_1_1PaginatedFetchAwaitable.html#a918b5140f23a6a747e04bb18e6abde9b',1,'cpp_restapi::detail::PaginatedFetchAwaitable::cancel']]],
+  ['cancellation_2',['Cancellation',['../index.html#autotoc_md21',1,'']]],
+  ['cancellationtoken_3',['CancellationToken',['../de/db6/namespacecpp__restapi.html#a137a6f919637dbaccbfe255b95f093c8',1,'cpp_restapi']]],
+  ['close_4',['close',['../d6/dff/structcpp__restapi_1_1ISseConnection.html#aecd028b8630dd3caac83cc7a7f714766',1,'cpp_restapi::ISseConnection']]],
+  ['cofetch_5',['coFetch',['../de/db6/namespacecpp__restapi.html#a576242a62050f0e4110b3c1b9c7ace49',1,'cpp_restapi::coFetch(IConnection &amp;connection, const std::string &amp;request)'],['../de/db6/namespacecpp__restapi.html#a40f8bacb2e5cf078920b91342699a80b',1,'cpp_restapi::coFetch(IConnection &amp;connection, const std::string &amp;request, IPaginationStrategy &amp;strategy)']]],
+  ['connection_6',['connection',['../d4/dbd/structcpp__restapi_1_1detail_1_1FetchAwaitable.html#ad1c5e183515734b98c25d1ad90891898',1,'cpp_restapi::detail::FetchAwaitable::connection'],['../da/d61/structcpp__restapi_1_1detail_1_1PaginatedFetchAwaitable.html#aad14a67d0aaf44ff4e3a23cde93e371e',1,'cpp_restapi::detail::PaginatedFetchAwaitable::connection']]],
+  ['connection_5fbuilder_2ehpp_7',['connection_builder.hpp',['../d7/dd4/connection__builder_8hpp.html',1,'']]],
+  ['connectionbuilder_8',['ConnectionBuilder',['../d3/dd8/classcpp__restapi_1_1GitHub_1_1ConnectionBuilder.html',1,'cpp_restapi::GitHub::ConnectionBuilder'],['../d3/dd8/classcpp__restapi_1_1GitHub_1_1ConnectionBuilder.html#a7fffe44745e2b38e13c95dc88d02c808',1,'cpp_restapi::GitHub::ConnectionBuilder::ConnectionBuilder()'],['../d3/dd8/classcpp__restapi_1_1GitHub_1_1ConnectionBuilder.html#a02daea0a18ccaf4f75042c5063c5bf84',1,'cpp_restapi::GitHub::ConnectionBuilder::ConnectionBuilder(const ConnectionBuilder &amp;)=delete']]],
+  ['coroutine_20helpers_9',['Coroutine Helpers',['../index.html#autotoc_md23',1,'']]],
+  ['coroutine_2ehpp_10',['coroutine.hpp',['../de/de0/coroutine_8hpp.html',1,'']]],
+  ['cpp_20httplib_11',['SSE with cpp-httplib',['../index.html#autotoc_md16',1,'']]],
+  ['cpp_20httplib_20example_3a_12',['cpp-httplib example:',['../index.html#autotoc_md12',1,'']]],
+  ['cpp_20httplib_20version_13',['cpp-httplib version',['../index.html#autotoc_md8',1,'']]],
+  ['cpp_5frestapi_14',['cpp_restapi',['../de/db6/namespacecpp__restapi.html',1,'']]],
+  ['cpp_5frestapi_3a_3adetail_15',['detail',['../d8/da9/namespacecpp__restapi_1_1detail.html',1,'cpp_restapi']]],
+  ['cpp_5frestapi_3a_3agithub_16',['GitHub',['../dc/de3/namespacecpp__restapi_1_1GitHub.html',1,'cpp_restapi']]],
+  ['create_5fcpp_2dhttplib_5fconnection_2ehpp_17',['create_cpp-httplib_connection.hpp',['../d5/d55/create__cpp-httplib__connection_8hpp.html',1,'']]],
+  ['create_5fcurl_5fconnection_2ehpp_18',['create_curl_connection.hpp',['../de/d43/create__curl__connection_8hpp.html',1,'']]],
+  ['create_5fqt_5fconnection_2ehpp_19',['create_qt_connection.hpp',['../d6/d99/create__qt__connection_8hpp.html',1,'']]],
+  ['createcpphttplibconnection_20',['createCppHttplibConnection',['../de/db6/namespacecpp__restapi.html#acbe40d7c469dc4bb521c04b5834f331b',1,'cpp_restapi']]],
+  ['createcurlconnection_21',['createCurlConnection',['../de/db6/namespacecpp__restapi.html#a0b010966850f60a11a30024fa2df9927',1,'cpp_restapi']]],
+  ['createqtconnection_22',['createQtConnection',['../de/db6/namespacecpp__restapi.html#aca6192c1d90d5288afc4a648e671ed5a',1,'cpp_restapi']]]
+];
